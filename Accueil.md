@@ -10,3 +10,7 @@ Notre client était une personne travaillant pour le laboratoire d'Annecy de Phy
 **Install guide**
 
 [Install guide]
+
+**Other**
+
+[Lexicon](https://www.camptocamp.org/articles/337564/fr/lexique-anglais-francais-des-termes-d-escalade)
