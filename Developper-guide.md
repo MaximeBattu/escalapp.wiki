@@ -1,6 +1,6 @@
 **[Home](https://github.com/MaximeBattu/escalapp/wiki)**
 
-**[Install guide](https://github.com/MaximeBattu/escalapp/wiki)**
+**[Install guide](https://github.com/MaximeBattu/escalapp/wiki/Install-guide)**
 
 # Prerequisite
 
